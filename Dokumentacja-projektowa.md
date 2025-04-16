@@ -46,49 +46,49 @@ Funkcje dostępne dla dzienikarza sportowego:
 
 | Nazwa przypadku użycia      | Przeglądanie artykułów prasowych                                        |
 |------------------------------|-------------------------------------------------------------------------|
-| Cel                         | Wyświetlenie artykułu prasowego napisanego przez dziennikarza sportowego |
-| Warunki wstępne             | Użytkownik musi być zalogowany                                         |
-| Warunek zakończenia sukcesem| Artykuł został wyświetlony                                             |
-| Stan końcowy - niepowodzenie| Artykuł nie został znaleziony                                          |
-| Główni aktorzy              | Kibic, dziennikarz sportowy                                            |
+| Cel                         | Wyświetlenie artykułu prasowego napisanego przez dziennikarza sportowego. |
+| Warunki wstępne             | Użytkownik musi być zalogowany.                                         |
+| Warunek zakończenia sukcesem| Artykuł został wyświetlony.                                             |
+| Stan końcowy - niepowodzenie| Artykuł nie został znaleziony.                                          |
+| Główni aktorzy              | Kibic, dziennikarz sportowy.                                            |
 | Aktorzy współuczestniczący  | -                                                                       |
-| Wywołanie                   | Użytkownik wybiera z zakładki Wiadomości artykuł                       |
+| Wywołanie                   | Użytkownik wybiera z zakładki *Wiadomości* artykuł.                       |
 | Include                     | -                                                                       |
 | Extend                      | -                                                                       |
-| Główny przepływ             | 1. Wybranie odpowiedniej kategorii artykułów  <br> 2. Wybranie konkretnego artykułu  <br> 3. Wyświetlenie artykułu |
-| Rozszerzenia                | 3.1 Niepoprawne wyświetlenie artykułu                                  |
+| Główny przepływ             | 1. Wybranie odpowiedniej kategorii artykułów.  <br> 2. Wybranie konkretnego artykułu.  <br> 3. Wyświetlenie artykułu. |
+| Rozszerzenia                | 3.1 Niepoprawne wyświetlenie artykułu.                                  |
 
 ## Przeglądanie ulubionych klubów
 
 | Nazwa przypadku użycia      | Przeglądanie ulubionych klubów                                           |
 |------------------------------|---------------------------------------------------------------------------|
-| Cel                         | Wyświetlenie klubów i lig ustawionych jako ulubione                      |
-| Warunki wstępne             | Użytkownik musi być zalogowany                                          |
-| Warunek zakończenia sukcesem| Lista ulubionych została wyświetlona                                   |
-| Stan końcowy - niepowodzenie| Lista ulubionych nie została wyświetlona                                |
-| Główni aktorzy              | Kibic, dziennikarz sportowy                                             |
+| Cel                         | Wyświetlenie klubów i lig ustawionych jako ulubione.                      |
+| Warunki wstępne             | Użytkownik musi być zalogowany.                                          |
+| Warunek zakończenia sukcesem| Lista ulubionych została wyświetlona.                                   |
+| Stan końcowy - niepowodzenie| Lista ulubionych nie została wyświetlona.                               |
+| Główni aktorzy              | Kibic, dziennikarz sportowy.                                             |
 | Aktorzy współuczestniczący  | -                                                                         |
-| Wywołanie                   | Użytkownik wybiera zakładkę Ulubione                                    |
+| Wywołanie                   | Użytkownik wybiera zakładkę Ulubione.                                    |
 | Include                     | -                                                                         |
 | Extend                      | Przeglądanie informacji o klubie                                        |
-| Główny przepływ             | 1. System wczytuje listę ulubionych klubów użytkownika <br> 2. System wyświetla listę ulubionych klubów |
-| Rozszerzenia                | 2.1 System wyświetla komunikat o błędzie, jeśli wystąpił problem z wczytaniem ulubionych klubów |
+| Główny przepływ             | 1. System wczytuje listę ulubionych klubów użytkownika. <br> 2. System wyświetla listę ulubionych klubów. |
+| Rozszerzenia                | 2.1 System wyświetla komunikat o błędzie, jeśli wystąpił problem z wczytaniem ulubionych klubów. |
 
 ## Przeglądanie informacji o klubie
 
 | Nazwa przypadku użycia      | Przeglądanie informacji o klubie                                        |
 |------------------------------|--------------------------------------------------------------------------|
-| Cel                         | Wyświetlenie informacji o klubie                                        |
-| Warunki wstępne             | Użytkownik musi być zalogowany                                          |
-| Warunek zakończenia sukcesem| Informacje o klubie zostały wyświetlone                                 |
-| Stan końcowy - niepowodzenie| Informacje o klubie nie zostały wyświetlone                             |
-| Główni aktorzy              | Kibic, dziennikarz sportowy                                             |
+| Cel                         | Wyświetlenie informacji o klubie.                                        |
+| Warunki wstępne             | Użytkownik musi być zalogowany.                                          |
+| Warunek zakończenia sukcesem| Informacje o klubie zostały wyświetlone.                                 |
+| Stan końcowy - niepowodzenie| Informacje o klubie nie zostały wyświetlone.                             |
+| Główni aktorzy              | Kibic, dziennikarz sportowy.                                             |
 | Aktorzy współuczestniczący  | -                                                                        |
-| Wywołanie                   | Użytkownik wybiera klub                                                 |
+| Wywołanie                   | Użytkownik wybiera klub.                                                 |
 | Include                     | -                                                                        |
-| Extend                      | Przeglądanie najważniejszych informacji o meczu, Przeglądanie danych piłkarza |
-| Główny przepływ             | 1. System pobiera dane dotyczące wybranego klubu z bazy danych <br> 2. Wyświetlenie podstawowych informacji: nazwa, logo, rok założenia, stadion, trener <br> 3. Wyświetlenie statystyk klubu: mecze, zwycięstwa, remisy, porażki, bilans bramek <br> 4. Lista nadchodzących meczów <br> 5. Lista zawodników z imieniem, nazwiskiem, zdjęciem |
-| Rozszerzenia                | 1.1 Komunikat o błędzie, jeśli dane nie mogą zostać pobrane             |
+| Extend                      | Przeglądanie najważniejszych informacji o meczu.<br> Przeglądanie danych piłkarza. |
+| Główny przepływ             | 1. System pobiera dane dotyczące wybranego klubu z bazy danych. <br> 2. Wyświetlenie podstawowych informacji: nazwa, logo, rok założenia, stadion, trener. <br> 3. Wyświetlenie statystyk klubu: mecze, zwycięstwa, remisy, porażki, bilans bramek. <br> 4. Lista nadchodzących meczów <br> 5. Lista zawodników z imieniem, nazwiskiem, zdjęciem. |
+| Rozszerzenia                | 1.1 Komunikat o błędzie, jeśli dane nie mogą zostać pobrane.             |
 
 ## Zarządzanie profilem
 

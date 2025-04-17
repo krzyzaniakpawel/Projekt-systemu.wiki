@@ -389,3 +389,60 @@ Funkcje dostępne dla dzienikarza sportowego:
 ![Untitled diagram-2025-04-17-174246](https://github.com/user-attachments/assets/cb5659f8-e311-42af-8c71-d44cd7b2c6bd)
 
 
+# 11. Diagramy stanów
+
+## Użytkownik
+
+![diagram-stanow-2-Użytkownik drawio](https://github.com/user-attachments/assets/f736b207-3928-40af-aaf6-ea9416a12cbf)
+
+## Artykuł prasowy
+
+![diagram-stanow-2-Artykuł Prasowy drawio](https://github.com/user-attachments/assets/c68137ab-19c5-4e7a-a496-a9a7ed9cb92e)
+
+# 12. Diagram wdrożeń
+
+![diagram-wdrozen](https://github.com/user-attachments/assets/2c5a4b14-af9c-445b-8bc9-b796cebf664a)
+
+# 13. Testowanie
+
+## Dodanie klubu do ulubionych
+
+**Cel testu**: Sprawdzenie, czy użytkownik może dodać klub do zakładki „Ulubione” i czy
+powiadomienia dla tego klubu są aktywowane.
+
+Szczegóły testu:
+- Warunki wstępne:
+  - Użytkownik musi być zalogowany.
+  - Klub musi istnieć w systemie (np. FC Barcelona).
+- Kroki testowe:
+  - Zaloguj się na konto użytkownika.
+  - Przejdź do informacji o wybranym klubie (np. z listy klubów w lidze).
+  - Kliknij przycisk „Dodaj do ulubionych”.
+  - Sprawdź, czy klub został dodany do zakładki „Ulubione”.
+  - Włącz powiadomienia dla tego klubu.
+  - Zweryfikuj, czy system wyświetla odpowiedni komunikat o aktywacji
+powiadomień.
+- Oczekiwany wynik:
+  - Klub jest widoczny w zakładce „Ulubione”.
+  - Powiadomienia dla wybranego klubu są aktywowane.
+
+## Przeglądanie szczegółów ligi
+
+**Cel testu**: Zweryfikowanie, czy użytkownik może przeglądać szczegóły wybranej ligi (np.
+Premier League).
+
+Szczegóły testu:
+- Warunki wstępne:
+  - Użytkownik musi być zalogowany.
+  - W bazie danych muszą istnieć informacje o ligach.
+- Kroki testowe:
+  1. Zaloguj się na konto użytkownika.
+  2. Przejdź do zakładki „Ligi”.
+  3. Wybierz dowolną ligę z listy (np. Premier League).
+  4. Sprawdź, czy aplikacja wyświetla szczegóły ligi, takie jak:
+  5. Aktualna tabela ligowa.
+  6. Terminarz nadchodzących meczów.
+  7. Statystyki drużynowe (punkty, wygrane, bilans bramkowy).
+- Oczekiwany wynik:
+  - Szczegóły ligi są wyświetlane prawidłowo.
+  - Brak komunikatów błędu podczas ładowania danych.

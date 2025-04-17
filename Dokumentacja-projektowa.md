@@ -359,3 +359,33 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Rozszerzenia | 1.1 System nie może pobrać danych zawodnika. |
 
 ![Diagram czynności-Przeglądanie danych piłkarza drawio](https://github.com/user-attachments/assets/a375bf02-2b39-4f6b-bf04-363f2d82fa46)
+
+# 8. Diagram ERD
+
+![Relational_1](https://github.com/user-attachments/assets/d34e750f-201d-4ef6-b376-c1ffcb65f0a8)
+
+![Logical](https://github.com/user-attachments/assets/7321e4cd-39b9-401c-81ba-702d2c9a082b)
+
+# 9. Diagram klas
+
+![](https://www.mermaidchart.com/raw/d90fb030-8bd3-41ae-a8bb-943805cc8250?theme=light&version=v0.1&format=svg)
+
+# 10. Diagram sekwencji
+
+## Gość
+
+![](https://www.mermaidchart.com/raw/bcd07ba3-b5de-4149-9cf7-958f04d933b4?theme=light&version=v0.1&format=svg)
+
+## Kibic
+
+![](https://www.mermaidchart.com/raw/590c88ee-24b8-4343-bf61-9e35c7909427?theme=light&version=v0.1&format=svg)
+
+## Dziennikarz
+
+![Untitled diagram-2025-04-17-174334](https://github.com/user-attachments/assets/070c255c-4b6c-4b5f-9dde-8b782d9c3d7a)
+
+## Administrator
+
+![Untitled diagram-2025-04-17-174246](https://github.com/user-attachments/assets/cb5659f8-e311-42af-8c71-d44cd7b2c6bd)
+
+

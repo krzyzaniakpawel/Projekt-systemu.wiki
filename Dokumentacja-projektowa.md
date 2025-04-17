@@ -58,6 +58,8 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Główny przepływ | 1. Wybranie odpowiedniej kategorii artykułów. <br> 2. Wybranie konkretnego artykułu. <br> 3. Wyświetlenie artykułu. |
 | Rozszerzenia | 3.1 Niepoprawne wyświetlenie artykułu. |
 
+![Diagram czynności-Przeglądanie artykułów prasowych drawio](https://github.com/user-attachments/assets/d02d268e-d914-4a3a-9ca5-7f709076352f)
+
 ## Przeglądanie ulubionych klubów
 
 | Nazwa przypadku użycia | Przeglądanie ulubionych klubów |
@@ -73,6 +75,9 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Extend | Przeglądanie informacji o klubie. |
 | Główny przepływ | 1. System wczytuje listę ulubionych klubów użytkownika. <br> 2. System wyświetla listę ulubionych klubów. |
 | Rozszerzenia | 2.1 System wyświetla komunikat o błędzie, jeśli wystąpił problem z wczytaniem ulubionych klubów. |
+
+![Diagram czynności-Przeglądanie ulubionych klubów drawio](https://github.com/user-attachments/assets/f55a711d-8801-4e13-a4a4-20515fd8d10e)
+
 
 ## Przeglądanie informacji o klubie 
 
@@ -90,6 +95,9 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Główny przepływ | 1. System pobiera dane dotyczące wybranego klubu z bazy danych. <br> 2. System wyświetla podstawowe informacje o klubie, takie jak: nazwa, logo, rok założenia, stadion, obecny trener. <br> 3. System wyświetla aktualne statystyki klubu, w tym: liczba rozegranych meczów, liczba zwycięstw, remisów, porażek, oraz bilans bramek w bieżącym sezonie. <br> 4. System prezentuje listę najbliższych meczów klubu wraz z datami, godzinami i przeciwnikami. <br> 5. System wyświetla listę zawodników w klubie wraz z ich imieniem i nazwiskiem oraz zdjęcie. |
 | Rozszerzenia | 1.1 System wyświetla komunikat o błędzie, jeśli dane klubu nie mogą zostać pobrane z bazy danych. |
 
+![Diagram czynności-Przeglądanie informacji o klubie drawio](https://github.com/user-attachments/assets/ae03b951-c0df-4b3e-a234-b6a56d024e71)
+
+
 ## Przeglądanie lig 
 
 | Nazwa przypadku użycia | Przeglądanie lig |
@@ -105,6 +113,9 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Extend | Przeglądanie najważniejszych informacji o meczu. <br> Przeglądanie informacji o klubie. |
 | Główny przepływ | 1. System pobiera listę dostępnych lig z bazy danych. <br> 2. System wyświetla listę lig w formie tabeli lub kart, zawierającą podstawowe informacje. <br> 3. Użytkownik wybiera konkretną ligę z listy. <br> 4. System pobiera szczegółowe informacje o wybranej lidze. <br> 5. System wyświetla szczegółowe informacje o lidze. |
 | Rozszerzenia | 1.1 System wyświetla komunikat o błędzie, jeśli lista lig nie może zostać pobrana z bazy danych. <br> 4.1 System wyświetla komunikat o błędzie, jeśli szczegółowe informacje o wybranej lidze nie zostały pobrane. <br> 5.1 Użytkownik dodaje wybrane kluby z ligi do ulubionych. <br> 5.2 System wyświetla puste pola, jeśli dane ligi są niekompletne lub nie mogą zostać wyświetlone. |
+
+![Diagram czynności-Przeglądanie lig drawio](https://github.com/user-attachments/assets/43355ec1-f518-4f57-b580-32ac1d8f3c09)
+
 
 ## Przeglądanie najważniejszych informacji o meczu 
 
@@ -122,68 +133,8 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Główny przepływ | 1. System pobiera szczegółowe dane o meczu z bazy danych. <br> 2. System wyświetla informacje przedmeczowe, takie jak: drużyny, data, godzina rozpoczęcia, stadion, oraz aktualny status (przed meczem, w trakcie, zakończony). <br> 3. W trakcie meczu system wyświetla aktualne wydarzenia w czasie rzeczywistym, takie jak: gole, asysty, żółte i czerwone kartki, zmiany zawodników oraz czas meczu. <br> 4. Użytkownik ma możliwość przeglądania dodatkowych informacji, takich jak skład drużyn, statystyki (np. posiadanie piłki, liczba strzałów), i ranking zawodników. <br> 5. Po zakończeniu meczu system wyświetla podsumowanie, w tym końcowy wynik, strzelców goli, i kluczowe wydarzenia. |
 | Rozszerzenia | 1.1 System wyświetla komunikat o błędzie, jeśli dane meczu nie mogą zostać pobrane z bazy danych. |
 
+![Diagram czynności-Przeglądanie najważniejszych informacji o meczu drawio](https://github.com/user-attachments/assets/869ecbfa-321f-4348-93ef-8c15ed4c51ab)
 
-## Zarządzanie profilem
-
-| Nazwa przypadku użycia | Zarządzanie profilem |
-|--|--|
-| Cel | Skonfigurowanie konta użytkownika. |
-| Warunki wstępne             | Użytkownik musi być zalogowany                                            |
-| Warunek zakończenia sukcesem| Użytkownikowi udało się poprawnie skonfigurować profil                    |
-| Aktorzy współuczestniczący  | -                                                                         |
-| Wywołanie                   | Użytkownik wybiera zakładkę Ulubione                                    |
-| Include                     | -                                                                         |
-| Extend                      | Przeglądanie informacji o klubie                                        |
-| Główny przepływ             | 1. System wczytuje listę ulubionych klubów użytkownika <br> 2. System wyświetla listę ulubionych klubów |
-| Rozszerzenia                | 2.1 System wyświetla komunikat o błędzie, jeśli wystąpił problem z wczytaniem ulubionych klubów |
-
-## Przeglądanie informacji o klubie
-
-| Nazwa przypadku użycia      | Przeglądanie informacji o klubie                                        |
-|-----------------------------|--------------------------------------------------------------------------|
-| Cel                         | Wyświetlenie informacji o klubie                                        |
-| Warunki wstępne             | Użytkownik musi być zalogowany                                          |
-| Warunek zakończenia sukcesem| Informacje o klubie zostały wyświetlone                                 |
-| Stan końcowy - niepowodzenie| Informacje o klubie nie zostały wyświetlone                             |
-| Główni aktorzy              | Kibic, dziennikarz sportowy                                             |
-| Aktorzy współuczestniczący  | -                                                                        |
-| Wywołanie                   | Użytkownik wybiera klub                                                 |
-| Include                     | -                                                                        |
-| Extend                      | Przeglądanie najważniejszych informacji o meczu, Przeglądanie danych piłkarza |
-| Główny przepływ             | 1. System pobiera dane dotyczące wybranego klubu z bazy danych <br> 2. Wyświetlenie podstawowych informacji: nazwa, logo, rok założenia, stadion, trener <br> 3. Wyświetlenie statystyk klubu: mecze, zwycięstwa, remisy, porażki, bilans bramek <br> 4. Lista nadchodzących meczów <br> 5. Lista zawodników z imieniem, nazwiskiem, zdjęciem |
-| Rozszerzenia                | 1.1 Komunikat o błędzie, jeśli dane nie mogą zostać pobrane             |
-
-## Przeglądanie lig
-
-| Nazwa przypadku użycia      | Przeglądanie lig                                                         |
-|-----------------------------|--------------------------------------------------------------------------|
-| Cel                         | Wyświetlenie informacji o lidze                                         |
-| Warunki wstępne             | Użytkownik musi być zalogowany                                          |
-| Warunek zakończenia sukcesem| Informacje o lidze zostały wyświetlone                                  |
-| Stan końcowy - niepowodzenie| Informacje o lidze nie zostały wyświetlone                              |
-| Główni aktorzy              | Kibic, dziennikarz sportowy                                             |
-| Aktorzy współuczestniczący  | -                                                                        |
-| Wywołanie                   | Użytkownik wybiera zakładkę Ligi                                        |
-| Include                     | -                                                                        |
-| Extend                      | Przeglądanie najważniejszych informacji o meczu, Przeglądanie informacji o klubie |
-| Główny przepływ             | 1. System pobiera listę dostępnych lig z bazy danych <br> 2. Wyświetlenie listy lig <br> 3. Użytkownik wybiera konkretną ligę <br> 4. System pobiera szczegóły ligi <br> 5. Wyświetlenie szczegółowych informacji o lidze |
-| Rozszerzenia                | 1.1 Komunikat o błędzie, jeśli lista lig nie może zostać pobrana <br> 4.1 Komunikat o błędzie, jeśli szczegóły ligi nie zostały pobrane <br> 5.1 Użytkownik dodaje wybrane kluby z ligi do ulubionych <br> 5.2 System wyświetla puste pola, jeśli dane ligi są niekompletne |
-
-## Przeglądanie najważniejszych informacji o meczu
-
-| Nazwa przypadku użycia      | Przeglądanie najważniejszych informacji o meczu                         |
-|-----------------------------|--------------------------------------------------------------------------|
-| Cel                         | Wyświetlenie aktualnych wydarzeń w meczu                                |
-| Warunki wstępne             | Użytkownik musi być zalogowany                                          |
-| Warunek zakończenia sukcesem| Informacje o meczu zostały wyświetlone                                  |
-| Stan końcowy - niepowodzenie| Informacje o meczu nie zostały wyświetlone                              |
-| Główni aktorzy              | Kibic, dziennikarz sportowy                                             |
-| Aktorzy współuczestniczący  | -                                                                        |
-| Wywołanie                   | Użytkownik wybiera interesujący go mecz                                 |
-| Include                     | -                                                                        |
-| Extend                      | -                                                                        |
-| Główny przepływ             | 1. System pobiera dane o meczu <br> 2. Wyświetlenie informacji przedmeczowych: drużyny, data, godzina, stadion, status <br> 3. Wyświetlenie wydarzeń meczu na żywo: gole, kartki, zmiany <br> 4. Możliwość przeglądania dodatkowych informacji: skład, statystyki, ranking <br> 5. Po meczu podsumowanie: wynik, gole, kluczowe wydarzenia |
-| Rozszerzenia                | 1.1 Komunikat o błędzie, jeśli dane meczu nie mogą zostać pobrane       |
 
 ## Zarejestruj się 
 
@@ -201,6 +152,9 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Główny przepływ | 1. Wyświetlenie formularza rejestracyjnego. <br> 2. Wprowadzenie e-maila. <br> 3. Wprowadzenie hasła. <br> 4. Wprowadzenie ponownie hasła. <br> 5. Zatwierdzenie przez użytkownika wprowadzonych danych do weryfikacji. <br> 6. Pomyślne utworzenie nowego użytkownika. |
 | Rozszerzenia | 6.1 Utworzenie nowego użytkownika nie powiodło się. |
 
+![Diagram czynności-Zarejestruj się drawio](https://github.com/user-attachments/assets/46d46ecd-d42c-4774-85bc-e7715ae37578)
+
+
 ## Zarządzanie profilem 
 
 | Nazwa przypadku użycia | Zarządzanie profilem |
@@ -216,6 +170,9 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Extend | - |
 | Główny przepływ | 1. Użytkownik wybiera tryb jasny lub ciemny dla aplikacji. <br> 2. Użytkownik ustawia format walutowy dla kursów bukmacherskich. <br> 3. Użytkownik włącza lub wyłącza wyświetlanie kursów bukmacherskich. <br> 4. Użytkownik konfiguruje powiadomienia, w tym: rozpoczęcie meczu ulubionej drużyny, bramki, czerwone kartki, koniec meczu. <br> 5. Użytkownik zatwierdza wprowadzone zmiany. |
 | Rozszerzenia | 1.1 System wyświetla komunikat o błędzie, jeśli nie udało się ustawić kolorystyki aplikacji. <br> 2.1 System wyświetla komunikat o błędzie, jeśli nie udało się ustawić formatu walutowego. <br> 3.1 System wyświetla komunikat o błędzie, jeśli nie udało się włączyć lub wyłączyć wyświetlania kursów bukmacherskich. <br> 4.1 System wyświetla komunikat o błędzie, jeśli nie udało się skonfigurować powiadomień. |
+
+![Diagram czynności-Zarządzanie profilem drawio](https://github.com/user-attachments/assets/d496d0cd-dce8-4546-a103-2ae8faef502c)
+
 
 ## Tworzenie kont dziennikarzy 
 
@@ -233,6 +190,9 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Główny przepływ | 1. System wyświetla formularz rejestracyjny dla konta dziennikarza sportowego. <br> 2. Administrator wprowadza e-mail i hasło. <br> 3. Administrator zatwierdza wprowadzone dane, klikając przycisk *Zarejestruj użytkownika*. <br> 4. System waliduje poprawność danych (np. format e-maila, długość hasła). <br> 5. System tworzy nowe konto w bazie danych i przypisuje do niego rolę Dziennikarz sportowy. <br> 6. Wyświetl komunikat o utworzeniu nowego konta dziennikarza. |
 | Rozszerzenia | 5.1 Utworzenie nowego użytkownika nie powiodło się. |
 
+![Diagram czynności-Tworzenie kont dziennikarzy drawio](https://github.com/user-attachments/assets/0c239d62-89c6-4155-998f-b5dce5a3f873)
+
+
 ## Moderowanie artykułów prasowych 
 
 | Nazwa przypadku użycia | Moderowanie artykułów prasowych |
@@ -248,6 +208,9 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Extend | - |
 | Główny przepływ | 1. Użytkownik wybiera artykuł, który chce edytować lub usunąć. <br> 2. Użytkownik wybiera jedną z opcji: edycja lub usunięcie artykułu. <br> 3. Użytkownik edytuje wskazane fragmenty tekstu artykułu lub potwierdza decyzję o usunięciu całego artykułu. <br> 4. Użytkownik zatwierdza wprowadzone zmiany lub usunięcie artykułu. |
 | Rozszerzenia | 4.1 System wyświetla komunikat o błędzie, jeśli nie udało się poprawnie zedytować lub usunąć artykułu. |
+
+![Diagram czynności-Moderowanie artykułów prasowych drawio](https://github.com/user-attachments/assets/c30f25be-498c-4ef5-bad0-62ea291d8232)
+
 
 ## Tworzenie artykułów prasowych 
 
@@ -265,6 +228,9 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Główny przepływ | 1. Wyświetlenie formularza do stworzenia artykułu. <br> 2. Wprowadzenie tytułu artykułu. <br> 3. Wprowadzenie kategorii artykułu. <br> 4. Wprowadzenie treści artykułu. <br> 5. Zatwierdzenie artykułu do opublikowania. <br> 6. Opublikowanie artykułu. |
 | Rozszerzenia | 6.1 Artykuł nie został opublikowany. |
 
+![Diagram czynności-Tworzenie artykułów prasowych drawio](https://github.com/user-attachments/assets/fe161b97-dffa-4519-b0fc-9b795b82ba99)
+
+
 ## Dostarczanie informacji o ligach 
 
 | Nazwa przypadku użycia | Dostarczanie informacji o ligach |
@@ -280,6 +246,9 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Extend | - |
 | Główny przepływ | 1. Dostawca API przetwarza żądanie i zwraca dane o ligach w odpowiedzi. <br> 2. Serwer odbiera dane o ligach i zapisuje je w swojej bazie danych. |
 | Rozszerzenia | 2.1 System wyświetla log błędu, jeśli pobrane dane są niekompletne lub niepoprawne. <br> 2.2 System ponawia próbę żądania, jeśli nie udało się odebrać danych z API. |
+
+![Diagram czynności-Dostarczanie informacji o ligach drawio](https://github.com/user-attachments/assets/2e39c44f-79b8-47bf-9018-4155c4ac137e)
+
 
 ## Dostarczanie informacji o meczu 
 
@@ -297,6 +266,8 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Główny przepływ | 1. Dostawca API przetwarza żądanie i zwraca dane o meczu w odpowiedzi. <br> 2. Serwer odbiera dane o meczu i zapisuje je w swojej bazie danych. |
 | Rozszerzenia | 2.1 System wyświetla log błędu, jeśli pobrane dane są niekompletne lub niepoprawne. <br> 2.2 System ponawia próbę żądania, jeśli nie udało się odebrać danych z API. |
 
+![Diagram czynności-Dostarczanie informacji o meczu drawio](https://github.com/user-attachments/assets/09cfafc6-d589-46a5-8992-d97b84ffd1af)
+
 ## Dostarczanie informacji o piłkarzach 
 
 | Nazwa przypadku użycia | Dostarczanie informacji o piłkarzach |
@@ -312,6 +283,8 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Extend | - |
 | Główny przepływ | 1. Dostawca API przetwarza żądanie i zwraca dane o piłkarzach w odpowiedzi. <br> 2. Serwer odbiera dane o piłkarzach i zapisuje je w swojej bazie danych. |
 | Rozszerzenia | 2.1 System wyświetla log błędu, jeśli pobrane dane są niekompletne lub niepoprawne. <br> 2.2 System ponawia próbę żądania, jeśli nie udało się odebrać danych z API. |
+
+![Diagram czynności-Dostarczanie informacji o piłkarzach drawio](https://github.com/user-attachments/assets/322d461d-4883-41a9-b124-1b96c849080d)
 
 ## Dostarczanie informacji o klubach 
 
@@ -329,6 +302,9 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Główny przepływ | 1. Dostawca API przetwarza żądanie i zwraca dane o klubach w odpowiedzi. <br> 2. Serwer odbiera dane o klubach i zapisuje je w swojej bazie danych. |
 | Rozszerzenia | 2.1 System wyświetla log błędu, jeśli pobrane dane są niekompletne lub niepoprawne. <br> 2.2 System ponawia próbę żądania, jeśli nie udało się odebrać danych z API. |
 
+![Diagram czynności-Dostarczanie informacji o klubach drawio](https://github.com/user-attachments/assets/dc046c61-a438-4e6a-9639-ac1fd4bdfb3c)
+
+
 ## Zaloguj się 
 
 | Nazwa przypadku użycia | Zaloguj się |
@@ -344,6 +320,8 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Extend | Przypomnij hasło |
 | Główny przepływ | 1. Wyświetlenie formularza logowania do systemu. <br> 2. Wprowadzenie e-maila. <br> 3. Wprowadzenie hasła. <br> 4. Zatwierdzenie danych. <br> 5. Weryfikacja danych przez serwer. <br> 6. Zalogowanie użytkownika do systemu. |
 | Rozszerzenia | 5.1 Nie udało się zalogować użytkownika do systemu. |
+
+![Diagram czynności-Zaloguj się drawio](https://github.com/user-attachments/assets/7c34c890-1702-4d9d-bf61-795aa1bea5ba)
 
 ## Przypomnij hasło 
 
@@ -361,6 +339,9 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Główny przepływ | 1. Wyświetlenie formularza zmiany hasła. <br> 2. Wprowadzenie e-maila. <br> 3. Zatwierdzenie e-maila przez użytkownika. <br> 4. Wysłanie wiadomości przez serwer na pocztę elektroniczną podaną przez użytkownika. <br> 5. Użytkownik wszedł w hiperłącze przesłane w wiadomości mailowej. <br> 6. Wprowadzenie nowego hasła. <br> 7. Ponowne wprowadzenie nowego hasła. <br> 8. Zatwierdzenie wprowadzonych haseł. <br> 9. Zmiana hasła. |
 | Rozszerzenia | 9.1 Nie udało się zmienić hasła. |
 
+![Diagram czynności-Przypomnij hasło drawio](https://github.com/user-attachments/assets/9372bab5-e002-4779-9ff2-6d36ddadc449)
+
+
 ## Przeglądanie danych piłkarza 
 
 | Nazwa przypadku użycia | Przeglądanie danych piłkarza |
@@ -376,3 +357,5 @@ Funkcje dostępne dla dzienikarza sportowego:
 | Extend | - |
 | Główny przepływ | 1. System pobiera dane zawodnika z bazy danych. <br> 2. System wyświetla szczegółowe informacje o piłkarzu, takie jak: imię, nazwisko, wiek, narodowość, pozycja na boisku, aktualny klub, liczba rozegranych meczów, gole, asysty, żółte i czerwone kartki w bieżącym sezonie. |
 | Rozszerzenia | 1.1 System nie może pobrać danych zawodnika. |
+
+![Diagram czynności-Przeglądanie danych piłkarza drawio](https://github.com/user-attachments/assets/a375bf02-2b39-4f6b-bf04-363f2d82fa46)

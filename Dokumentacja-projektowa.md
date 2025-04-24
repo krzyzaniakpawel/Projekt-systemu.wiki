@@ -446,3 +446,28 @@ Szczegóły testu:
 - Oczekiwany wynik:
   - Szczegóły ligi są wyświetlane prawidłowo.
   - Brak komunikatów błędu podczas ładowania danych.
+
+
+# Bezpieczeństwo
+
+W aplikacji internetowej zaprojektowano szereg mechanizmów mających na celu zapewnienie bezpieczeństwa danych użytkowników oraz całego systemu. Poniżej przedstawiono kluczowe elementy:
+
+## Szyfrowanie haseł
+Wszystkie hasła użytkowników są przechowywane w bazie danych w postaci zaszyfrowanej z użyciem funkcji haszującej. Dzięki temu nie ma możliwości ich bezpośredniego odzyskania – podczas logowania porównywane są jedynie hasze haseł.
+
+## Ochrona danych wrażliwych
+Dane wrażliwe, takie jak informacje o kontach użytkowników czy role administracyjne, są dostępne wyłącznie dla uprawnionych użytkowników zgodnie z zasadami **RBAC (Role-Based Access Control)**.
+
+## HTTPS (SSL/TLS)
+Cała komunikacja między użytkownikiem a serwerem odbywa się przez szyfrowane połączenie HTTPS, zabezpieczone certyfikatem SSL (np. Let's Encrypt). Gwarantuje to poufność i integralność przesyłanych danych.
+
+## Autoryzacja i uwierzytelnianie
+- Proces rejestracji obejmuje dokładną walidację danych wejściowych po stronie serwera.
+- Mechanizmy uwierzytelniania zapewniają, że tylko zarejestrowani i zalogowani użytkownicy mają dostęp do zasobów aplikacji.
+
+## Walidacja danych wejściowych
+- Wszystkie dane przesyłane do serwera są filtrowane i walidowane w celu zapobiegania atakom typu **SQL Injection** oraz **Cross-Site Scripting (XSS)**.
+
+## Uprawnienia i kontrola dostępu
+- Panel administracyjny jest dostępny wyłącznie dla kont z przypisaną odpowiednią rolą.
+- Logika serwera uniemożliwia użytkownikom edycję danych innych użytkowników lub dostęp do niedozwolonych zasobów.

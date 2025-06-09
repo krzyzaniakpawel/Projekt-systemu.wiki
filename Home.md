@@ -7,8 +7,7 @@ piłki nożnej.
 
 Serwis będzie intuicyjny i dostępny zarówno na komputerach, jak i urządzeniach mobilnych.
 
-Użytkownicy będą mogli śledzić wyniki swoich ulubionych drużyn i zawodników w czasie
-rzeczywistym, co zwiększy ich zaangażowanie oraz zachęci do regularnych odwiedzin strony.
+Docelowym odbiorcą są kibice piłki nożnej – zarówno ci śledzący rozgrywki okazjonalnie, jak i bardziej zaangażowani fani, którzy chcą mieć szybki dostęp do wyników.
 
 Dochody z projektu będą generowane dzięki reklamom Google Ads oraz współpracy z
 zaprzyjaźnionym bukmacherem, co pozwoli na dalszy rozwój serwisu i jego bieżące utrzymanie.
@@ -184,3 +183,8 @@ równoważenie obciążenia.
 
 Ograniczenia wynikające z działania systemu obejmują wyłącznie wyświetlanie i przetwarzanie
 danych piłkarskich dostarczanych przez zewnętrzne API.
+
+
+# Zakres projektu
+
+System „GolInfo” umożliwia użytkownikom przeglądanie informacji o ligach, klubach, piłkarzach oraz meczach piłkarskich, a także zarządzanie listą ulubionych klubów po zalogowaniu. Oferuje funkcje rejestracji i logowania, prezentuje szczegółowe dane oraz statystyki dotyczące rozgrywek, drużyn i zawodników. System został zaprojektowany z myślą o przejrzystości interfejsu oraz intuicyjnej obsłudze przez użytkownika.

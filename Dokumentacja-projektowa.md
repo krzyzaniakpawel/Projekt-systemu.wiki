@@ -360,9 +360,17 @@ Funkcje dostępne dla dzienikarza sportowego:
 
 ![Diagram czynności-Przeglądanie danych piłkarza drawio](https://github.com/user-attachments/assets/a375bf02-2b39-4f6b-bf04-363f2d82fa46)
 
-# 8. Diagram ERD
+# 8. Bazy danych
+
+## Model koncepcyjny
+
+Model koncepcyjny bazy danych dla aplikacji piłkarskiej zakłada istnienie powiązanych ze sobą encji odzwierciedlających strukturę świata piłki nożnej oraz funkcjonalności związane z użytkownikami aplikacji. Centralnym elementem systemu są mecze piłkarskie, które są powiązane z klubami uczestniczącymi w rozgrywkach oraz ligą, w ramach której się odbywają. Każdy mecz zawiera szczegóły takie jak liczba zdobytych bramek, posiadanie piłki, sytuacje bramkowe, rzuty rożne, rzuty wolne, rzuty karne, spalone, faule i podania. Kluby piłkarskie są przypisane do konkretnych lig i posiadają swoje kadry zawodników, z których każdy ma przypisane dane osobowe, pozycję na boisku oraz indywidualne statystyki sezonowe. Dodatkowo system uwzględnia użytkowników, którzy mogą tworzyć konta, logować się oraz śledzić wyniki i statystyki. Dane użytkowników są bezpiecznie przechowywane, a każdy z nich ma możliwość dodawania wybranych klubów do listy ulubionych, co umożliwia szybki dostęp do informacji o interesujących ich zespołach.
+
+## Model fizyczny
 
 ![Relational_1](https://github.com/user-attachments/assets/d34e750f-201d-4ef6-b376-c1ffcb65f0a8)
+
+## Model logiczny
 
 ![Logical](https://github.com/user-attachments/assets/7321e4cd-39b9-401c-81ba-702d2c9a082b)
 

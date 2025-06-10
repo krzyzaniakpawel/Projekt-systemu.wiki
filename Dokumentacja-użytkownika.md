@@ -65,3 +65,37 @@ Prezentuje informacje na temat wybranej drużyny oraz jej zawodników i terminar
 
 - Kliknięcie w mecz – przejście do [**strony szczegółów meczu**](#6-strona-szczegółów-meczu)
 - Kliknięcie w zawodnika – przejście do [**strony szczegółów zawodnika**](#5-strona-szczegółów-zawodnika)
+
+## 5. Strona szczegółów zawodnika
+
+### Opis
+
+Strona zawiera szczegółowe informacje o wybranym piłkarzu.
+
+### Dane zawodnika
+
+- Zdjęcie  
+- Imię i nazwisko  
+- Wiek  
+- Narodowość  
+- Pozycja na boisku
+
+*Brak dodatkowych interakcji – strona pełni funkcję informacyjną.*
+
+## 6. Strona szczegółów meczu
+
+### Opis
+
+Strona zawiera pełne statystyki rozegranego spotkania. Dane przedstawione w formie tabelarycznej.
+
+### Statystyki meczu
+
+- Wynik (gole)  
+- Posiadanie piłki  
+- Sytuacje bramkowe  
+- Rzuty rożne  
+- Rzuty wolne  
+- Rzuty karne  
+- Spalone  
+- Faule  
+- Podania

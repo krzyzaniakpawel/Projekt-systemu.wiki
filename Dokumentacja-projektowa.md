@@ -1,6 +1,6 @@
 # 5. Użytkownicy
 
-## 5.1. Administratorzy (kluczowy)
+## 5.1. Administratorzy (kluczowy) [implementacja w drugim etapie]
 
 Osoby odpowiedzialne za zarządzanie systemem oraz jego konfigurację i bezpieczeństwo.
 
@@ -25,7 +25,7 @@ Funkcje dostępne dla kibica:
 - dodawanie klubów do zakładki ulubione,
 - zarządzanie ustawieniami konta.
 
-## 5.3. Dziennikarze sportowi
+## 5.3. Dziennikarze sportowi [implementacja w drugim etapie]
 Osoby korzystające z aplikacji do zbierania szczegółowych danych i statystyk,
 umożliwiających tworzenie profesjonalnych artykułów, analiz i relacji sportowych.
 
@@ -42,7 +42,7 @@ Funkcje dostępne dla dzienikarza sportowego:
 
 # 7. Diagramy scenariuszy przypadków użycia
 
-## Przeglądanie artykułów prasowych
+## Przeglądanie artykułów prasowych [implementacja w drugim etapie]
 
 | Nazwa przypadku użycia | Przeglądanie artykułów prasowych |
 |-------------------------|-------------------------------------|
@@ -155,7 +155,7 @@ Funkcje dostępne dla dzienikarza sportowego:
 ![Diagram czynności-Zarejestruj się drawio](https://github.com/user-attachments/assets/46d46ecd-d42c-4774-85bc-e7715ae37578)
 
 
-## Zarządzanie profilem 
+## Zarządzanie profilem [implementacja w drugim etapie] 
 
 | Nazwa przypadku użycia | Zarządzanie profilem |
 |-------------------------|----------------------|
@@ -174,7 +174,7 @@ Funkcje dostępne dla dzienikarza sportowego:
 ![Diagram czynności-Zarządzanie profilem drawio](https://github.com/user-attachments/assets/d496d0cd-dce8-4546-a103-2ae8faef502c)
 
 
-## Tworzenie kont dziennikarzy 
+## Tworzenie kont dziennikarzy [implementacja w drugim etapie]
 
 | Nazwa przypadku użycia | Tworzenie kont dziennikarzy |
 |-------------------------|-----------------------------|
@@ -193,7 +193,7 @@ Funkcje dostępne dla dzienikarza sportowego:
 ![Diagram czynności-Tworzenie kont dziennikarzy drawio](https://github.com/user-attachments/assets/0c239d62-89c6-4155-998f-b5dce5a3f873)
 
 
-## Moderowanie artykułów prasowych 
+## Moderowanie artykułów prasowych [implementacja w drugim etapie]
 
 | Nazwa przypadku użycia | Moderowanie artykułów prasowych |
 |-------------------------|----------------------------------|
@@ -212,7 +212,7 @@ Funkcje dostępne dla dzienikarza sportowego:
 ![Diagram czynności-Moderowanie artykułów prasowych drawio](https://github.com/user-attachments/assets/c30f25be-498c-4ef5-bad0-62ea291d8232)
 
 
-## Tworzenie artykułów prasowych 
+## Tworzenie artykułów prasowych [implementacja w drugim etapie]
 
 | Nazwa przypadku użycia | Tworzenie artykułów prasowych |
 |-------------------------|-------------------------------|
@@ -250,7 +250,7 @@ Funkcje dostępne dla dzienikarza sportowego:
 ![Diagram czynności-Dostarczanie informacji o ligach drawio](https://github.com/user-attachments/assets/2e39c44f-79b8-47bf-9018-4155c4ac137e)
 
 
-## Dostarczanie informacji o meczu 
+## Dostarczanie informacji o meczu [implementacja w drugim etapie]
 
 | Nazwa przypadku użycia | Dostarczanie informacji o meczu |
 |-------------------------|-------------------------------|
@@ -268,7 +268,7 @@ Funkcje dostępne dla dzienikarza sportowego:
 
 ![Diagram czynności-Dostarczanie informacji o meczu drawio](https://github.com/user-attachments/assets/09cfafc6-d589-46a5-8992-d97b84ffd1af)
 
-## Dostarczanie informacji o piłkarzach 
+## Dostarczanie informacji o piłkarzach [implementacja w drugim etapie]
 
 | Nazwa przypadku użycia | Dostarczanie informacji o piłkarzach |
 |-------------------------|-----------------------------------|
@@ -286,7 +286,7 @@ Funkcje dostępne dla dzienikarza sportowego:
 
 ![Diagram czynności-Dostarczanie informacji o piłkarzach drawio](https://github.com/user-attachments/assets/322d461d-4883-41a9-b124-1b96c849080d)
 
-## Dostarczanie informacji o klubach 
+## Dostarczanie informacji o klubach [implementacja w drugim etapie]
 
 | Nazwa przypadku użycia | Dostarczanie informacji o klubach |
 |-------------------------|----------------------------------|
@@ -323,7 +323,7 @@ Funkcje dostępne dla dzienikarza sportowego:
 
 ![Diagram czynności-Zaloguj się drawio](https://github.com/user-attachments/assets/7c34c890-1702-4d9d-bf61-795aa1bea5ba)
 
-## Przypomnij hasło 
+## Przypomnij hasło [implementacja w drugim etapie]
 
 | Nazwa przypadku użycia | Przypomnij hasło |
 |-------------------------|-------------------|

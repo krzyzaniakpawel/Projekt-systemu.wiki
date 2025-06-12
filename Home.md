@@ -1,3 +1,7 @@
+# GolInfo
+Skrót: GI
+Autorzy: Paweł Krzyżaniak, Dawid Sokół
+
 # 1. Cel projektu
 
 Celem projektu jest stworzenie aplikacji sieciowej, która umożliwi użytkownikom łatwy dostęp do
@@ -86,7 +90,7 @@ Historia meczów:
 - Przegląd rozegranych meczów zawodnika, wraz ze statystykami meczowymi (np. liczba
 bramek, asyst, kartek).
 
-## 2.5. Artykuły prasowe
+## 2.5. Artykuły prasowe [implementacja w drugim etapie]
 
 **Przegląd artykułów**: Użytkownicy mogą przeglądać najnowsze artykuły prasowe związane z
 meczami, drużynami oraz wydarzeniami w świecie piłki nożnej.
@@ -107,7 +111,7 @@ Powiadomienia o zdarzeniach w meczach:
 - Użytkownik może włączyć powiadomienia dla ulubionych drużyn, aby otrzymywać
 informacje o kluczowych zdarzeniach (np. gol, kartka) w czasie rzeczywistym.
 
-## 2.7. Zarządzanie kontem
+## 2.7. Zarządzanie kontem [implementacja w drugim etapie]
 Ustawienia powiadomień:
 - Użytkownik może skonfigurować powiadomienia o nadchodzących wydarzeniach,
 takich jak rozpoczęcie meczu ulubionej drużyny, bramki, czerwone kartki, koniec meczu

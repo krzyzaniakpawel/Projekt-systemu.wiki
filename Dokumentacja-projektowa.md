@@ -409,7 +409,11 @@ Model koncepcyjny bazy danych dla aplikacji piłkarskiej zakłada istnienie powi
 
 # 12. Diagram wdrożeń
 
-![diagram-wdrozen](https://github.com/user-attachments/assets/2c5a4b14-af9c-445b-8bc9-b796cebf664a)
+![diagram-wdrozen](https://github.com/user-attachments/assets/a9a73555-a77b-4bd5-a470-84db320168a5)
+
+# Diagram komponentów
+
+![diagram-komponentow](https://github.com/user-attachments/assets/7b50c7fe-9747-4d30-a6c5-7bc2b38cbf9e)
 
 # 13. Testowanie
 

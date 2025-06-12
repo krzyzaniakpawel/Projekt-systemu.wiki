@@ -1458,3 +1458,18 @@ Interfejs zachowuje pełną funkcjonalność i czytelność przy powiększeniu t
 
 ## 5. Brak ograniczeń czasowych
 Użytkownicy nie są ograniczani czasowo podczas wykonywania czynności, takich jak wypełnianie formularzy.
+
+## 6. Unikanie migających treści
+W aplikacji nie stosuje się migających elementów, co zapobiega wywoływaniu ataków epilepsji.
+
+## 7. Opisowe nagłówki i uporządkowanie treści
+Wszystkie sekcje i podstrony posiadają opisowe, łatwe do zidentyfikowania nagłówki, co ułatwia orientację w treści.
+
+## 8. Przewidywalna nawigacja i spójność interfejsu
+Nawigacja oraz układ elementów są spójne na wszystkich podstronach, dzięki czemu użytkownik zawsze wie, czego się spodziewać.
+
+## 9. Prosty i zrozumiały język
+W treściach aplikacji unika się żargonu, skrótów i idiomów, stosując prosty, zrozumiały język.
+
+## 10. Deklaracja języka strony
+W kodzie strony określono język główny (`<html lang="pl">`), co umożliwia poprawne działanie czytników ekranu i innych technologii wspomagających.

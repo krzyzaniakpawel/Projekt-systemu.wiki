@@ -1439,3 +1439,22 @@ Aplikacja została zaprojektowana w oparciu o wzorzec Widok-Kontroler, który je
 ```
 
 </details>
+
+# Zastosowane rozwiązania zwiększające dostępność (Deklaracja zgodności z WCAG)
+
+Aplikacja została zaprojektowana z uwzględnieniem wytycznych WCAG 2.1 na poziomie AA. Poniżej przedstawiono konkretne rozwiązania wdrożone w projekcie, które wspierają osoby z różnymi dysfunkcjami (wzrok, słuch, koordynacja ruchowa):
+
+## 1. Responsywność interfejsu
+Strona automatycznie dostosowuje się do szerokości ekranu urządzenia, zapewniając czytelność i dostępność informacji zarówno na komputerach, jak i urządzeniach mobilnych.
+
+## 2. Logiczna struktura treści
+Do budowy interfejsu używane są semantyczne znaczniki HTML, takie jak nagłówki (`<h1>`, `<h2>`, itd.), listy i sekcje, co ułatwia nawigację oraz zrozumienie struktury strony przez technologie asystujące.
+
+## 3. Kontrast kolorystyczny
+Kolory tekstu i tła zostały dobrane w taki sposób, aby zapewnić odpowiedni kontrast, zgodnie z wymaganiami WCAG, co ułatwia czytanie osobom słabowidzącym.
+
+## 4. Czytelność przy powiększeniu
+Interfejs zachowuje pełną funkcjonalność i czytelność przy powiększeniu tekstu do minimum 200%, co wspiera osoby z ograniczonym wzrokiem.
+
+## 5. Brak ograniczeń czasowych
+Użytkownicy nie są ograniczani czasowo podczas wykonywania czynności, takich jak wypełnianie formularzy.

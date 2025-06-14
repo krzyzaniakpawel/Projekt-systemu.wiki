@@ -82,7 +82,20 @@ $user->password = Hash::make($request->password);
 Takie podejście uniemożliwia przechowywanie haseł w formie jawnej i chroni je nawet w przypadku potencjalnego wycieku danych.
 
 ## 2. HTTPS
-W celu zapewnienia poufności przesyłanych danych, aplikacja została przygotowana do pracy w środowisku HTTPS. W pliku konfiguracyjnym `.env` ustawiono wartość `APP_URL=https://GolInfo.com`, a na serwerze produkcyjnym wdrożono certyfikat SSL, np. przy użyciu Let's Encrypt. Dzięki temu cała komunikacja między klientem a serwerem odbywa się w sposób szyfrowany.
+W celu zapewnienia poufności przesyłanych danych, aplikacja została przygotowana do pracy w środowisku HTTPS. W pliku konfiguracyjnym `.env` ustawiono wartość `APP_URL=https://projekt-systemu-1.onrender.com/`, a na serwerze produkcyjnym wdrożono certyfikat SSL, np. przy użyciu Let's Encrypt. Dzięki temu cała komunikacja między klientem a serwerem odbywa się w sposób szyfrowany.
+
+Dodatkowo, w celu wymuszenia użycia protokołu HTTPS w środowisku produkcyjnym, w pliku `AppServiceProvider.php` dodano odpowiedni zapis:
+
+```PHP
+public function boot(): void
+{
+    if (app()->environment('production')) {
+        URL::forceScheme('https');
+    }
+}
+```
+
+Rozwiązanie to sprawia, że wszystkie generowane adresy URL będą używać protokołu HTTPS, co zapobiega przypadkowemu przesyłaniu danych w sposób nieszyfrowany.
 
 ## 3. Uwierzytelnianie i autoryzacja
 

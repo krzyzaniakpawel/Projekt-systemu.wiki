@@ -1,4 +1,4 @@
-# 📘 Podręcznik użytkownika – Aplikacja informacyjna o piłce nożnej
+# Podręcznik użytkownika – Aplikacja informacyjna o piłce nożnej
 
 ## Spis treści
 

@@ -476,15 +476,6 @@ Cała komunikacja między użytkownikiem a serwerem odbywa się przez szyfrowane
 - Logika serwera uniemożliwia użytkownikom edycję danych innych użytkowników lub dostęp do niedozwolonych zasobów.
 
 
-# Architektura
-
-Aplikacja została zaprojektowana w oparciu o wzorzec Widok-Kontroler, który jest domyślnie wspierany przez framework Laravel. Logika aplikacji została podzielona na dwie główne warstwy:
-
-- Kontroler – warstwa pośrednicząca pomiędzy widokami a modelami. Odpowiada za przetwarzanie żądań użytkownika, pobieranie danych z modelu i przekazywanie ich do widoku.
-
-- Widok – odpowiada za prezentację danych użytkownikowi. Wykorzystano blade templates w Laravelu do tworzenia szablonów HTML.
-
-
 # Kod SQL
 
 <details>

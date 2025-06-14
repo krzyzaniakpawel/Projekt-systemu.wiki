@@ -1,3 +1,9 @@
+# Diagram klas
+
+![diagram-klas](https://github.com/user-attachments/assets/ee5d9136-3a88-4db2-a0bb-ae65d8b90f86)
+
+<!---![](https://www.mermaidchart.com/raw/d90fb030-8bd3-41ae-a8bb-943805cc8250?theme=light&version=v0.1&format=svg)-->
+
 # Testy jednostkowe
 
 <details>

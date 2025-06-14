@@ -409,14 +409,6 @@ Model koncepcyjny bazy danych dla aplikacji piłkarskiej zakłada istnienie powi
 
 ![diagram-stanow-2-Artykuł Prasowy drawio](https://github.com/user-attachments/assets/c68137ab-19c5-4e7a-a496-a9a7ed9cb92e)
 
-# 12. Diagram wdrożeń
-
-![diagram-wdrozen](https://github.com/user-attachments/assets/a9a73555-a77b-4bd5-a470-84db320168a5)
-
-# Diagram komponentów
-
-![diagram-komponentow](https://github.com/user-attachments/assets/7b50c7fe-9747-4d30-a6c5-7bc2b38cbf9e)
-
 # 13. Testowanie
 
 ## Dodanie klubu do ulubionych

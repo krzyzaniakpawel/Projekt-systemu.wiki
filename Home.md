@@ -4,6 +4,8 @@ Skrót: GI
 
 Autorzy: Paweł Krzyżaniak, Dawid Sokół
 
+Adres strony: https://projekt-systemu-1.onrender.com/
+
 # Cel projektu
 
 Celem projektu jest stworzenie aplikacji sieciowej, która umożliwi użytkownikom łatwy dostęp do

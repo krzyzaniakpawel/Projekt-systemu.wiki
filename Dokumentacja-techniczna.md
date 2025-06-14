@@ -1,3 +1,64 @@
+# Instalacja i konfiguracja
+
+## 1. Pobranie repozytorium
+
+Sklonuj repozytorium na swój komputer:
+
+```php
+git clone https://github.com/twoj-uzytkownik/twoje-repozytorium.git
+cd twoje-repozytorium
+```
+
+## 2. Instalacja zależności PHP
+
+Zainstaluj zależności projektu za pomocą Composera:
+
+```php
+composer install
+```
+
+## 3. Konfiguracja pliku środowiskowego
+
+Skopiuj plik `.env.example` do `.env` (jeśli nie istnieje) lub skonfiguruj istnieący `.env` zgodnie z wymaganiami projektu:
+
+```php
+cp .env.example .env
+```
+
+Ustaw odpowiednie dane dostępowe do bazy danych i inne ustawienia w pliku `.env`.
+
+## 4. Wygenerowanie klucza aplikacji
+
+Wygeneruj klucz aplikacji Laravel:
+
+```php
+php artisan key:generate
+```
+
+## 5. Migracje bazy danych
+
+Wykonaj migracje, aby utworzyć wymagane tabele w bazie danych:
+
+```php
+php artisan migrate
+```
+
+## 6. Uruchomienie aplikacji
+
+Uruchom lokalny serwer deweloperski:
+
+```php
+php artisan serve
+```
+
+Aplikacja będzie dostępna pod adresem: http://localhost:8000
+
+---
+
+**Uwaga:**
+Jeśli korzystasz z bazy Oracle, upewnij się, że masz zainstalowane odpowiednie rozszerzenia PHP oraz skonfigurowane połączenie z bazą danych.
+W razie problemów z zależnościami lub konfiguracją środowiska sprawdź oficjalną dokumentację Laravel oraz dokumentację sterownika Oracle dla PHP.
+
 # Implementacja zaplanowanych mechanizmów zapewniających bezpieczeństwo w praktyce
 
 ## 1. Szyfrowanie haseł

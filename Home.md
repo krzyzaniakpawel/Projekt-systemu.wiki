@@ -1,5 +1,7 @@
 # GolInfo
+
 Skrót: GI
+
 Autorzy: Paweł Krzyżaniak, Dawid Sokół
 
 # 1. Cel projektu

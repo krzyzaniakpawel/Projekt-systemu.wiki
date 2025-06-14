@@ -374,7 +374,7 @@ Model koncepcyjny bazy danych dla aplikacji piłkarskiej zakłada istnienie powi
 
 ![Logical](https://github.com/user-attachments/assets/7321e4cd-39b9-401c-81ba-702d2c9a082b)
 
-# Diagram sekwencji
+# Diagramy sekwencji
 
 ## Gość
 

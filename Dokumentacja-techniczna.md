@@ -1,3 +1,11 @@
+# Diagram wdrożeń
+
+![diagram-wdrozen](https://github.com/user-attachments/assets/a9a73555-a77b-4bd5-a470-84db320168a5)
+
+# Diagram komponentów
+
+![diagram-komponentow](https://github.com/user-attachments/assets/7b50c7fe-9747-4d30-a6c5-7bc2b38cbf9e)
+
 # Instalacja i konfiguracja
 
 ## 1. Pobranie repozytorium

@@ -4,7 +4,7 @@ Skrót: GI
 
 Autorzy: Paweł Krzyżaniak, Dawid Sokół
 
-# 1. Cel projektu
+# Cel projektu
 
 Celem projektu jest stworzenie aplikacji sieciowej, która umożliwi użytkownikom łatwy dostęp do
 informacji o meczach piłkarskich, drużynach oraz zawodnikach w jednym miejscu. Użytkownicy
@@ -18,9 +18,21 @@ Docelowym odbiorcą są kibice piłki nożnej – zarówno ci śledzący rozgryw
 Dochody z projektu będą generowane dzięki reklamom Google Ads oraz współpracy z
 zaprzyjaźnionym bukmacherem, co pozwoli na dalszy rozwój serwisu i jego bieżące utrzymanie.
 
-# 2. Wymagania funkcjonalne
+# Zakres projektu
 
-## 2.1. Przeglądanie lig
+System „GolInfo” umożliwia użytkownikom przeglądanie informacji o ligach, klubach, piłkarzach oraz meczach piłkarskich, a także zarządzanie listą ulubionych klubów po zalogowaniu. Oferuje funkcje rejestracji i logowania, prezentuje szczegółowe dane oraz statystyki dotyczące rozgrywek, drużyn i zawodników. System został zaprojektowany z myślą o przejrzystości interfejsu oraz intuicyjnej obsłudze przez użytkownika.
+
+# Architektura
+
+Aplikacja została zaprojektowana w oparciu o wzorzec Widok-Kontroler, który jest domyślnie wspierany przez framework Laravel. Logika aplikacji została podzielona na dwie główne warstwy:
+
+- Kontroler – warstwa pośrednicząca pomiędzy widokami a modelami. Odpowiada za przetwarzanie żądań użytkownika, pobieranie danych z modelu i przekazywanie ich do widoku.
+
+- Widok – odpowiada za prezentację danych użytkownikowi. Wykorzystano blade templates w Laravelu do tworzenia szablonów HTML.
+
+# Wymagania funkcjonalne
+
+## 1. Przeglądanie lig
 Lista lig:
 - Aplikacja umożliwia przeglądanie dostępnych lig, takich jak Premier League, La Liga, Serie A itp.
 - Lista jest filtrowana i sortowana według kraju lub popularności.
@@ -45,7 +57,7 @@ każdej ligi, np. Ekstraklasa 2023/2024, Serie A 2022/2023.
 - Dostęp do szczegółów: Każdy poprzedni sezon zawiera tabelę ligową, terminarz, statystyki
 drużynowe i szczegóły wybranych meczów.
 
-## 2.2. Przeglądanie przebiegu meczu
+## 2. Przeglądanie przebiegu meczu
 Minuta zdarzenia i typ zdarzenia:
 - Aplikacja pokazuje najważniejsze wydarzenia meczu, wyświetlając czas (minuta) i typ
 zdarzenia, takie jak kartki, bramki, zmiany zawodników, które wydarzyły się w meczu.
@@ -62,7 +74,7 @@ Bukmacherzy:
 - Wyświetlanie aktualnych kursów zaprzyjaźnionych bukmacherów, dzięku udostępnionych
 przez nich API.
 
-## 2.3. Przeglądanie klubu
+## 3. Przeglądanie klubu
 Lista meczów już rozegranych oraz nadchodzących w sezonie, z opcją przeglądania statystyk i
 wyników.
 
@@ -74,7 +86,7 @@ zdrowia.
 
 Transfery: Historia transferów klubu, zawierająca zawodników.
 
-## 2.4. Przeglądanie danych piłkarza
+## 4. Przeglądanie danych piłkarza
 Podstawowe dane osobowe:
 - Imię, nazwisko, data urodzenia (aktualny wiek) oraz narodowość.
 
@@ -92,7 +104,7 @@ Historia meczów:
 - Przegląd rozegranych meczów zawodnika, wraz ze statystykami meczowymi (np. liczba
 bramek, asyst, kartek).
 
-## 2.5. Artykuły prasowe [implementacja w drugim etapie]
+## 5. Artykuły prasowe [implementacja w drugim etapie]
 
 **Przegląd artykułów**: Użytkownicy mogą przeglądać najnowsze artykuły prasowe związane z
 meczami, drużynami oraz wydarzeniami w świecie piłki nożnej.
@@ -104,7 +116,7 @@ treści.
 **Powiadomienia**: Możliwość włączania powiadomień o nowych artykułach dotyczących ulubionych
 drużyn.
 
-## 2.6. Zakładka ulubione
+## 6. Zakładka ulubione
 Dodawanie drużyny do ulubionych:
 - Użytkownik może dodać wybraną drużynę do zakładki ulubionych, co umożliwia łatwy
 dostęp do jej statystyk i nadchodzących meczów.
@@ -113,7 +125,7 @@ Powiadomienia o zdarzeniach w meczach:
 - Użytkownik może włączyć powiadomienia dla ulubionych drużyn, aby otrzymywać
 informacje o kluczowych zdarzeniach (np. gol, kartka) w czasie rzeczywistym.
 
-## 2.7. Zarządzanie kontem [implementacja w drugim etapie]
+## 7. Zarządzanie kontem [implementacja w drugim etapie]
 Ustawienia powiadomień:
 - Użytkownik może skonfigurować powiadomienia o nadchodzących wydarzeniach,
 takich jak rozpoczęcie meczu ulubionej drużyny, bramki, czerwone kartki, koniec meczu
@@ -127,9 +139,9 @@ Kursy bukmacherskie:
 - pokazywanie kursów w wykazie meczów,
 - format walutowy kursów, np. EUR, PLN, USD.
 
-# 3. Wymagania niefunkcjonalne
+# Wymagania niefunkcjonalne
 
-## 3.1. Wydajność
+## 1. Wydajność
 
 Aplikacja powinna zapewniać szybki czas odpowiedzi, nawet przy dużym obciążeniu. To
 szczególnie istotne w momentach wysokiej aktywności, takich jak dni rozgrywania popularnych
@@ -144,7 +156,7 @@ Obciążenie serwera:
 zminimalizować ryzyko przeciążeń. Może to wymagać implementacji load balancingu
 (równoważenia obciążenia).
 
-## 3.2. Responsywność
+## 2. Responsywność
 
 Aplikacja musi działać poprawnie na różnych urządzeniach (smartfony, tablety, komputery
 stacjonarne) i obsługiwać różne systemy operacyjne (iOS, Android, Windows, macOS).
@@ -161,7 +173,7 @@ aby zapewnić spójność wyglądu i funkcjonalności.
 w różnych warunkach (np. niska prędkość internetu), kluczowe jest zoptymalizowanie
 aplikacji pod kątem zużycia danych i szybkości działania.
 
-## 3.3. Dostępność
+## 3. Dostępność
 
 Aplikacja powinna być dostępna bez przerw, szczególnie w czasie meczów i innych kluczowych
 wydarzeń piłkarskich, aby użytkownicy mieli zawsze dostęp do najnowszych wyników i statystyk
@@ -178,7 +190,7 @@ Monitorowanie aplikacji:
 - Monitorowanie aplikacji w czasie rzeczywistym pozwoli na szybkie wykrywanie i
 reagowanie na problemy związane z dostępnością oraz potencjalne błędy.
 
-# 4. Ograniczenia
+# Ograniczenia
 
 Ograniczenia wynikające z dostępnych środków finansowych, które muszą pokryć koszty integracji
 z płatnymi API dostarczającymi dane piłkarskie oraz koszty utrzymania serwerów.
@@ -191,6 +203,3 @@ Ograniczenia wynikające z działania systemu obejmują wyłącznie wyświetlani
 danych piłkarskich dostarczanych przez zewnętrzne API.
 
 
-# Zakres projektu
-
-System „GolInfo” umożliwia użytkownikom przeglądanie informacji o ligach, klubach, piłkarzach oraz meczach piłkarskich, a także zarządzanie listą ulubionych klubów po zalogowaniu. Oferuje funkcje rejestracji i logowania, prezentuje szczegółowe dane oraz statystyki dotyczące rozgrywek, drużyn i zawodników. System został zaprojektowany z myślą o przejrzystości interfejsu oraz intuicyjnej obsłudze przez użytkownika.
